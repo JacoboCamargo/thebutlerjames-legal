@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Butler - James — Política de Privacidad</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; color: #1a1a1a; background: #f5f3ee;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { border-bottom: 1px solid #d8d3c8; padding-bottom: 20px; margin-bottom: 28px; }
+  h1 { font-size: 1.6rem; margin: 0 0 12px; }
+  h2 { font-size: 1.2rem; margin: 34px 0 10px; }
+  .meta { font-size: .95rem; color: #555; }
+  .meta strong { color: #1a1a1a; }
+  a { color: #0b7d6e; }
+  ul, ol { padding-left: 22px; } li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .92rem; }
+  th, td { border: 1px solid #d8d3c8; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: rgba(11,125,110,.08); }
+  .table-scroll { overflow-x: auto; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #d8d3c8; font-size: .85rem; color: #666; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #14140f; color: #e8e5dd; }
+    header, footer, th, td { border-color: #333; }
+    .meta { color: #aaa; } .meta strong { color: #e8e5dd; }
+    a { color: #4fd1bf; } th { background: rgba(79,209,191,.12); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Política de Privacidad — The Butler - James</h1>
+    <p class="meta">
+      <strong>Aplicación:</strong> The Butler - James (com.santoria.thebutlerjames)<br>
+      <strong>Responsable del tratamiento:</strong> SantorIA — Jacobo Camargo, Colombia<br>
+      <strong>Contacto:</strong> <a href="mailto:santor.iaproducts@gmail.com">santor.iaproducts@gmail.com</a><br>
+      <strong>Última actualización:</strong> 15 de julio de 2026
+    </p>
+  </header>
+
+  <p>Esta Política de Privacidad describe cómo The Butler - James (en adelante, «la Aplicación»,
+    «nosotros») recopila, usa y protege tu información personal cuando usas nuestra aplicación móvil
+    para iOS y Android. Se rige por la Ley 1581 de 2012 de Colombia y el Decreto 1377 de 2013, así
+    como por el GDPR cuando aplique a usuarios en la Unión Europea.</p>
+
+  <h2>1. Información que recopilamos</h2>
+  <p><strong>Al registrarte:</strong> nombre completo, correo electrónico, contraseña (almacenada con
+    hash bcrypt, nunca en texto plano). Si usas Apple Sign In: identificador anónimo de Apple. Si usas
+    Google Sign In: nombre, correo y avatar de Google.</p>
+  <p><strong>De tu perfil:</strong> rango de edad, ciudad de residencia, foto de perfil (opcional),
+    número de WhatsApp (opcional, para avisos), código de referido (opcional).</p>
+  <p><strong>De tu uso:</strong> recordatorios (título, fecha, monto, categoría, fotos y PDF adjuntos),
+    notas, categorías personalizadas, mensajes con el Asistente de IA, token de notificaciones push
+    (cuando lo autorices).</p>
+  <p><strong>Que NO sale de tu dispositivo:</strong> los datos de la <strong>Bóveda</strong>
+    (contraseñas, datos sensibles, fotos y documentos) se almacenan <strong>únicamente en tu
+    dispositivo, cifrados localmente</strong> — en iOS mediante Keychain + Data Protection; en Android
+    mediante Argon2id + una clave de cifrado de datos (DEK). Esta información nunca se envía a nuestros
+    servidores ni a terceros.</p>
+  <p><strong>Que NO recopilamos:</strong> ubicación GPS, tu lista de contactos sin permiso explícito,
+    el contenido de otras apps, identificadores publicitarios, ni rastreo fuera de la aplicación.</p>
+
+  <h2>2. Cómo usamos tu información</h2>
+  <ul>
+    <li>Proveerte el servicio de recordatorios y notas.</li>
+    <li>Enviarte notificaciones locales y push sobre tus recordatorios próximos.</li>
+    <li>Enviarte avisos por WhatsApp cuando lo actives para un recordatorio (usando el número que nos das).</li>
+    <li>Personalizar el Asistente de IA con tu ciudad y rango de edad (fechas de impuestos locales, calendarios de pago).</li>
+    <li>Permitirte iniciar sesión y mantener tu cuenta.</li>
+    <li>Responder a tus solicitudes de soporte y prevenir abuso.</li>
+  </ul>
+
+  <h2>3. Compartir con terceros</h2>
+  <p>Compartimos información con los siguientes proveedores, únicamente para hacer funcionar la app:</p>
+  <div class="table-scroll">
+  <table>
+    <tr><th>Tercero</th><th>Qué reciben</th><th>Para qué</th></tr>
+    <tr><td>Supabase (base de datos)</td><td>Información de tu cuenta y recordatorios</td><td>Almacenamiento seguro</td></tr>
+    <tr><td>Anthropic (modelo Claude)</td><td>Tus mensajes con el Asistente, tu ciudad y rango de edad</td><td>Procesar las respuestas del Asistente</td></tr>
+    <tr><td>Apple Push / Firebase Cloud Messaging</td><td>Token de notificación</td><td>Enviarte avisos push (iOS / Android)</td></tr>
+    <tr><td>Meta WhatsApp Business</td><td>Tu número de WhatsApp y el texto del aviso</td><td>Enviarte el recordatorio por WhatsApp (si lo activas)</td></tr>
+    <tr><td>Apple / Google Sign In</td><td>Identificadores de autenticación</td><td>Verificar tu identidad al ingresar</td></tr>
+  </table>
+  </div>
+  <p><strong>No vendemos tu información</strong> a terceros bajo ninguna circunstancia, y
+    <strong>no la usamos para publicidad</strong>.</p>
+
+  <h2>4. Almacenamiento y retención</h2>
+  <ul>
+    <li>Tus datos se almacenan en servidores de Supabase (Estados Unidos).</li>
+    <li>Conservamos tu información mientras tu cuenta esté activa.</li>
+    <li>Si eliminas tu cuenta, tus datos personales se eliminan de inmediato de los sistemas activos y
+      cualquier copia residual en respaldos cifrados en un plazo máximo de <strong>30 días</strong>,
+      salvo lo que la ley obligue a conservar (p. ej. registros fiscales).</li>
+    <li>Los datos de la Bóveda nunca salen de tu dispositivo; su eliminación es instantánea al borrarlos en la app.</li>
+  </ul>
+
+  <h2>5. Seguridad</h2>
+  <ul>
+    <li>Todas las conexiones usan HTTPS / TLS.</li>
+    <li>Las contraseñas se almacenan con hash bcrypt.</li>
+    <li>La base de datos usa Row-Level Security (RLS): cada usuario solo accede a sus propios datos.</li>
+    <li>La Bóveda se cifra con la seguridad nativa del dispositivo (iOS: Keychain + Data Protection; Android: Argon2id + DEK).</li>
+    <li>Las credenciales de servicios externos se gestionan como secretos del lado del servidor.</li>
+  </ul>
+  <p>Ningún sistema es 100% seguro. Si detectamos una vulneración, te notificaremos por correo dentro de las 72 horas.</p>
+
+  <h2>6. Tus derechos</h2>
+  <p>De acuerdo con la Ley 1581/2012 (Colombia) y el GDPR (Europa), puedes acceder, rectificar,
+    eliminar, exportar (portabilidad), oponerte al tratamiento y retirar tu consentimiento. Escríbenos
+    a <a href="mailto:santor.iaproducts@gmail.com">santor.iaproducts@gmail.com</a> (respuesta en máx.
+    15 días hábiles). Para eliminar tu cuenta directamente:
+    <strong>Perfil → Eliminar mi cuenta</strong> —
+    ver <a href="./">la guía de eliminación de cuenta y datos</a>.</p>
+
+  <h2>7. Menores de edad</h2>
+  <p>La aplicación está dirigida a adultos. No recopilamos intencionalmente información de menores de
+    13 años. Si un menor creó una cuenta, contáctanos y la eliminaremos.</p>
+
+  <h2>8. Cookies y rastreo</h2>
+  <p>La aplicación móvil no usa cookies ni identificadores publicitarios (IDFA/AAID), ni rastreo entre apps.</p>
+
+  <h2>9. Cambios a esta política</h2>
+  <p>Podemos actualizar esta política ocasionalmente. Si los cambios son materiales, te notificaremos
+    dentro de la aplicación. La fecha de «Última actualización» refleja la versión vigente.</p>
+
+  <h2>10. Contacto</h2>
+  <p><strong>Responsable:</strong> SantorIA — Jacobo Camargo · <strong>País:</strong> Colombia ·
+    <strong>Correo:</strong> santor.iaproducts@gmail.com. Si consideras que no atendimos tu solicitud,
+    puedes acudir a la Superintendencia de Industria y Comercio (SIC), www.sic.gov.co.</p>
+
+  <footer>
+    The Butler - James is developed by SantorIA. Contact: santor.iaproducts@gmail.com
+  </footer>
+</div>
+</body>
+</html>
